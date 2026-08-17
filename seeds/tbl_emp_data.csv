@@ -1,0 +1,51 @@
+employee_id,full_name,gender,age,department,job_title,location,annual_salary,email,status
+EMP001,Emily Smith,Non-binary,39,Sales,Account Executive,San Francisco,76000,emily.smith@company.com,Terminated
+EMP002,Sandra Williams,Non-binary,49,Engineering,Software Engineer,New York,105000,sandra.williams@company.com,Active
+EMP003,Thomas Martin,Male,57,Sales,Sales Development Rep,Remote,157000,thomas.martin@company.com,Active
+EMP004,Charles Jackson,Female,22,Sales,Sales Development Rep,Tokyo,137000,charles.jackson@company.com,Active
+EMP005,David Miller,Female,28,Engineering,Senior Engineer,New York,141000,david.miller@company.com,Active
+EMP006,Ashley Rodriguez,Male,51,Finance,Financial Analyst,Tokyo,70000,ashley.rodriguez@company.com,On Leave
+EMP007,Karen Martin,Female,58,Sales,Sales Development Rep,New York,61000,karen.martin@company.com,Terminated
+EMP008,Jessica Martinez,Male,36,Engineering,Senior Engineer,London,166000,jessica.martinez@company.com,Terminated
+EMP009,Nancy Garcia,Female,44,Sales,Sales Development Rep,London,68000,nancy.garcia@company.com,On Leave
+EMP010,Sarah Moore,Non-binary,37,Sales,Sales Manager,Tokyo,119000,sarah.moore@company.com,Terminated
+EMP011,Sandra Davis,Non-binary,42,Engineering,Software Engineer,New York,130000,sandra.davis@company.com,Active
+EMP012,Robert Williams,Male,58,Operations,Operations Manager,San Francisco,177000,robert.williams@company.com,Active
+EMP013,Charles Jones,Female,30,Sales,Sales Development Rep,Remote,117000,charles.jones@company.com,Terminated
+EMP014,Daniel Wilson,Non-binary,47,Marketing,Marketing Specialist,San Francisco,180000,daniel.wilson@company.com,Active
+EMP015,Michael Johnson,Male,31,Operations,Operations Coordinator,Tokyo,66000,michael.johnson@company.com,Active
+EMP016,Joseph Martin,Female,55,Marketing,Marketing Director,New York,79000,joseph.martin@company.com,Terminated
+EMP017,Sandra Rodriguez,Non-binary,43,Engineering,Senior Engineer,Tokyo,90000,sandra.rodriguez@company.com,Active
+EMP018,John Rodriguez,Non-binary,34,Marketing,Growth Marketer,New York,71000,john.rodriguez@company.com,Active
+EMP019,Robert Thomas,Female,25,Finance,Financial Analyst,London,129000,robert.thomas@company.com,Active
+EMP020,Ashley Wilson,Male,30,Sales,Sales Manager,London,89000,ashley.wilson@company.com,Active
+EMP021,Jessica Moore,Female,34,Marketing,Marketing Specialist,Remote,173000,jessica.moore@company.com,Active
+EMP022,Lisa Anderson,Female,24,Finance,Financial Analyst,London,57000,lisa.anderson@company.com,Active
+EMP023,Emily Davis,Female,50,Engineering,Software Engineer,San Francisco,50000,emily.davis@company.com,Active
+EMP024,Betty Moore,Female,48,Engineering,Engineering Manager,San Francisco,170000,betty.moore@company.com,On Leave
+EMP025,Robert Lopez,Male,35,Operations,Operations Coordinator,San Francisco,78000,robert.lopez@company.com,Active
+EMP026,Nancy Lopez,Non-binary,23,Marketing,Growth Marketer,San Francisco,160000,nancy.lopez@company.com,Active
+EMP027,Daniel Jones,Female,37,Sales,Sales Manager,New York,102000,daniel.jones@company.com,Active
+EMP028,Nancy Moore,Non-binary,33,Engineering,Senior Engineer,London,173000,nancy.moore@company.com,Active
+EMP029,William Thomas,Female,23,Marketing,Marketing Director,Tokyo,82000,william.thomas@company.com,Active
+EMP030,David Hernandez,Female,41,Engineering,Software Engineer,Tokyo,167000,david.hernandez@company.com,Active
+EMP031,Sandra Jones,Female,32,HR,HR Specialist,San Francisco,140000,sandra.jones@company.com,Active
+EMP032,Nancy Jones,Male,33,Operations,Operations Manager,London,178000,nancy.jones@company.com,Active
+EMP033,James Lopez,Male,47,Finance,Finance Manager,New York,164000,james.lopez@company.com,Active
+EMP034,John Hernandez,Non-binary,59,Finance,Financial Analyst,Remote,87000,john.hernandez@company.com,Active
+EMP035,Jane Thomas,Male,46,Finance,Finance Manager,Tokyo,142000,jane.thomas@company.com,Active
+EMP036,Sarah Smith,Male,57,Engineering,Software Engineer,Remote,107000,sarah.smith@company.com,Active
+EMP037,Daniel Hernandez,Male,30,Sales,Account Executive,Remote,168000,daniel.hernandez@company.com,Active
+EMP038,Nancy Wilson,Male,39,Finance,Financial Analyst,Remote,163000,nancy.wilson@company.com,Active
+EMP039,David Johnson,Female,34,Marketing,Marketing Specialist,Remote,164000,david.johnson@company.com,Active
+EMP040,Nancy Brown,Male,32,HR,HR Specialist,San Francisco,122000,nancy.brown@company.com,Active
+EMP041,Jane Moore,Male,26,Finance,Financial Analyst,London,111000,jane.moore@company.com,Active
+EMP042,Ashley Anderson,Male,23,Engineering,Software Engineer,Remote,60000,ashley.anderson@company.com,Terminated
+EMP043,John Brown,Male,54,Engineering,Engineering Manager,San Francisco,75000,john.brown@company.com,Active
+EMP044,Jane Miller,Female,52,Sales,Sales Development Rep,London,94000,jane.miller@company.com,Active
+EMP045,David Martin,Non-binary,57,HR,HR Manager,Tokyo,93000,david.martin@company.com,Active
+EMP046,John Lopez,Male,48,Finance,Finance Manager,Tokyo,145000,john.lopez@company.com,Active
+EMP047,Jessica Moore,Female,42,Finance,Financial Analyst,Tokyo,101000,jessica.moore@company.com,Active
+EMP048,Betty Garcia,Non-binary,23,Sales,Account Executive,San Francisco,71000,betty.garcia@company.com,Active
+EMP049,David Jones,Non-binary,48,Operations,Operations Manager,New York,172000,david.jones@company.com,Active
+EMP050,Betty Moore,Female,45,Sales,Sales Manager,New York,62000,betty.moore@company.com,Active
