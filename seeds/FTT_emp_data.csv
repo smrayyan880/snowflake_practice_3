@@ -1,4 +1,4 @@
-Employee ID,Full Name,Gender,Age,Department,Job Title,Location,Annual Salary,Email
+Employee_ID,Full_Name,Gender,Age,Department,Job_Title,Location,Annual_Salary,Email
 EMP0001,Neha Nair,Female,53,Legal,Compliance Officer,Bengaluru,1080000,neha.nair1@company.com
 EMP0002,Sneha Reddy,Female,38,Sales,Account Executive,Bengaluru,2221000,sneha.reddy2@company.com
 EMP0003,Yash Verma,Male,57,Marketing,SEO Analyst,Hyderabad,2333000,yash.verma3@company.com
