@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: src
+    database: dbt_sample_cust
+    schema: sch_sample_cust
+    tables: 
+    - name: tbl_cust_data
+    - name: tbl_nation_data

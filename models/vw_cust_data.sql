@@ -1,0 +1,1 @@
+select c_custkey,c_name, c_address,c_phone from dbt_sample_cust.sch_sample_cust.tbl_cust_data
