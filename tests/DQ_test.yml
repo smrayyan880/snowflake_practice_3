@@ -1,0 +1,30 @@
+version: 2
+models:
+    - name: vw_sample_cust_test
+      columns:
+        - name: customer_id
+          tests:
+            - unique
+            - not_null
+    - name: vw_sample_ord_test
+      columns: 
+        - name: order_id
+          tests:
+            - unique
+            - not_null
+        - name: customer_id
+          tests:
+            - not_null
+        - name: status
+          tests:
+            - accepted_values:
+                arguments:
+                 values: ['shipped','returned','completed','return_pending','placed']
+        - name: customer_id
+          tests:
+            - relationships:
+                arguments:
+                  to: ref('vw_sample_cust_test')
+                  field: customer_id
+            
+            

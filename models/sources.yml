@@ -7,3 +7,6 @@ sources:
     - name: tbl_cust_data
     - name: tbl_nation_data
     - name: tbl_emp_info
+    - name: customers
+    - name: orders
+    - name: payment
